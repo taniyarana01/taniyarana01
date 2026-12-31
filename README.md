@@ -1,17 +1,16 @@
 # Taniya Rajput
 
-**Full Stack Developer | Generative AI Enthusiast**
+*Mern  Stack Developer 
+I'm a Computer Science student focused on Mern-stack development and building practical web applications. I enjoy working across the frontend and backend, integrating APIs, and exploring how AI can solve real-world problems.
 
-I'm a Computer Science student focused on full-stack development and building practical web applications. I enjoy working across the frontend and backend, integrating APIs, and exploring how AI can solve real-world problems.
-
-### About Me
+# About Me
 
 - Pursuing B.Tech in Computer Science at Quantum University.
 - Working with React.js, Node.js, Express.js, and MongoDB.
 - Interested in building scalable applications and integrating Generative AI into software products.
 - Continuously improving my development skills through hands-on projects.
 
-### Technical Skills
+# Technical Skills
 
 - **Frontend:** React.js, JavaScript, HTML, CSS
 - **Backend:** Node.js, Express.js, REST APIs
@@ -19,7 +18,7 @@ I'm a Computer Science student focused on full-stack development and building pr
 - **AI Integration:** Google Gemini API
 - **Tools & Concepts:** Git, GitHub, JWT Authentication
 
-### Selected Projects
+# Selected Projects
 
 **BusinessIQ**  
 A business management platform designed to help businesses manage sales, customers, payments, and business insights.
